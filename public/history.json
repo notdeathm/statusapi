@@ -1,24 +1,12 @@
 {
   "success": true,
-  "timestamp": "2026-12-10T20:01:14.781Z",
+  "timestamp": "2026-12-11T10:05:56.588Z",
   "services": [
     {
       "serviceId": "notdeath-website",
       "serviceName": "NotDeath Portfolio",
       "overallUptime30d": 100,
       "history": [
-        {
-          "date": "2026-11-11",
-          "status": "up",
-          "responseTime": 454,
-          "avgResponseTime": 300,
-          "upCount": 4,
-          "degradedCount": 0,
-          "downCount": 0,
-          "totalCount": 4,
-          "incidents": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-11-12",
           "status": "up",
@@ -366,6 +354,18 @@
           "totalCount": 2,
           "incidents": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-11",
+          "status": "up",
+          "responseTime": 231,
+          "avgResponseTime": 231,
+          "upCount": 1,
+          "degradedCount": 0,
+          "downCount": 0,
+          "totalCount": 1,
+          "incidents": 0,
+          "uptime": 100
         }
       ]
     },
@@ -374,18 +374,6 @@
       "serviceName": "StatusAPI",
       "overallUptime30d": 100,
       "history": [
-        {
-          "date": "2026-11-11",
-          "status": "up",
-          "responseTime": 122,
-          "avgResponseTime": 76,
-          "upCount": 4,
-          "degradedCount": 0,
-          "downCount": 0,
-          "totalCount": 4,
-          "incidents": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-11-12",
           "status": "up",
@@ -731,6 +719,18 @@
           "degradedCount": 0,
           "downCount": 0,
           "totalCount": 2,
+          "incidents": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-11",
+          "status": "up",
+          "responseTime": 75,
+          "avgResponseTime": 75,
+          "upCount": 1,
+          "degradedCount": 0,
+          "downCount": 0,
+          "totalCount": 1,
           "incidents": 0,
           "uptime": 100
         }
