@@ -1,18 +1,6 @@
 {
   "notdeath-website": [
     {
-      "date": "2026-11-15",
-      "status": "up",
-      "responseTime": 474,
-      "avgResponseTime": 309,
-      "upCount": 4,
-      "degradedCount": 0,
-      "downCount": 0,
-      "totalCount": 4,
-      "incidents": 0,
-      "uptime": 100
-    },
-    {
       "date": "2026-11-16",
       "status": "up",
       "responseTime": 387,
@@ -359,6 +347,18 @@
       "totalCount": 1,
       "incidents": 0,
       "uptime": 100
+    },
+    {
+      "date": "2026-12-15",
+      "status": "up",
+      "responseTime": 414,
+      "avgResponseTime": 414,
+      "upCount": 1,
+      "degradedCount": 0,
+      "downCount": 0,
+      "totalCount": 1,
+      "incidents": 0,
+      "uptime": 100
     }
   ],
   "github-notdeath-repo": [
@@ -664,18 +664,6 @@
     }
   ],
   "status-api": [
-    {
-      "date": "2026-11-15",
-      "status": "up",
-      "responseTime": 115,
-      "avgResponseTime": 105,
-      "upCount": 4,
-      "degradedCount": 0,
-      "downCount": 0,
-      "totalCount": 4,
-      "incidents": 0,
-      "uptime": 100
-    },
     {
       "date": "2026-11-16",
       "status": "up",
@@ -1017,6 +1005,18 @@
       "status": "up",
       "responseTime": 70,
       "avgResponseTime": 70,
+      "upCount": 1,
+      "degradedCount": 0,
+      "downCount": 0,
+      "totalCount": 1,
+      "incidents": 0,
+      "uptime": 100
+    },
+    {
+      "date": "2026-12-15",
+      "status": "up",
+      "responseTime": 324,
+      "avgResponseTime": 324,
       "upCount": 1,
       "degradedCount": 0,
       "downCount": 0,
