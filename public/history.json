@@ -1,24 +1,12 @@
 {
   "success": true,
-  "timestamp": "2026-12-15T07:56:26.592Z",
+  "timestamp": "2026-12-16T03:26:53.160Z",
   "services": [
     {
       "serviceId": "notdeath-website",
       "serviceName": "NotDeath Portfolio",
       "overallUptime30d": 100,
       "history": [
-        {
-          "date": "2026-11-16",
-          "status": "up",
-          "responseTime": 387,
-          "avgResponseTime": 349,
-          "upCount": 3,
-          "degradedCount": 0,
-          "downCount": 0,
-          "totalCount": 3,
-          "incidents": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-11-17",
           "status": "up",
@@ -366,6 +354,18 @@
           "totalCount": 1,
           "incidents": 0,
           "uptime": 100
+        },
+        {
+          "date": "2026-12-16",
+          "status": "up",
+          "responseTime": 192,
+          "avgResponseTime": 192,
+          "upCount": 1,
+          "degradedCount": 0,
+          "downCount": 0,
+          "totalCount": 1,
+          "incidents": 0,
+          "uptime": 100
         }
       ]
     },
@@ -374,18 +374,6 @@
       "serviceName": "StatusAPI",
       "overallUptime30d": 100,
       "history": [
-        {
-          "date": "2026-11-16",
-          "status": "up",
-          "responseTime": 100,
-          "avgResponseTime": 133,
-          "upCount": 3,
-          "degradedCount": 0,
-          "downCount": 0,
-          "totalCount": 3,
-          "incidents": 0,
-          "uptime": 100
-        },
         {
           "date": "2026-11-17",
           "status": "up",
@@ -727,6 +715,18 @@
           "status": "up",
           "responseTime": 324,
           "avgResponseTime": 324,
+          "upCount": 1,
+          "degradedCount": 0,
+          "downCount": 0,
+          "totalCount": 1,
+          "incidents": 0,
+          "uptime": 100
+        },
+        {
+          "date": "2026-12-16",
+          "status": "up",
+          "responseTime": 83,
+          "avgResponseTime": 83,
           "upCount": 1,
           "degradedCount": 0,
           "downCount": 0,
