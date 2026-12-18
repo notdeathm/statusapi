@@ -1,6 +1,6 @@
 {
   "success": true,
-  "timestamp": "2026-12-18T02:15:06.302Z",
+  "timestamp": "2026-12-18T08:21:56.561Z",
   "version": "4.0",
   "services": [
     {
@@ -19,16 +19,16 @@
         "serviceId": "notdeath-website",
         "status": "up",
         "statusCode": 200,
-        "responseTime": 411,
-        "timestamp": "2026-12-18T02:15:06.717Z",
-        "lastChecked": "2026-12-18T02:15:06.717Z",
+        "responseTime": 357,
+        "timestamp": "2026-12-18T08:21:56.922Z",
+        "lastChecked": "2026-12-18T08:21:56.922Z",
         "uptime": 100,
         "error": null,
         "errorReason": null,
         "probe": {
           "ok": true,
           "statusCode": 200,
-          "responseTime": 411,
+          "responseTime": 357,
           "attempts": 1,
           "error": null,
           "matchedExpectedText": null
@@ -52,16 +52,16 @@
         "serviceId": "status-api",
         "status": "up",
         "statusCode": 200,
-        "responseTime": 414,
-        "timestamp": "2026-12-18T02:15:07.140Z",
-        "lastChecked": "2026-12-18T02:15:07.140Z",
+        "responseTime": 128,
+        "timestamp": "2026-12-18T08:21:57.056Z",
+        "lastChecked": "2026-12-18T08:21:57.056Z",
         "uptime": 100,
         "error": null,
         "errorReason": null,
         "probe": {
           "ok": true,
           "statusCode": 200,
-          "responseTime": 414,
+          "responseTime": 128,
           "attempts": 1,
           "error": null,
           "matchedExpectedText": null
@@ -81,8 +81,8 @@
       "down": 0,
       "maintenance": 0
     },
-    "averageResponseTime": 413,
-    "lastChecked": "2026-12-18T02:15:06.302Z",
+    "averageResponseTime": 243,
+    "lastChecked": "2026-12-18T08:21:56.561Z",
     "servicesHealthy": 2
   }
 }
