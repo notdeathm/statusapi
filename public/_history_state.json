@@ -351,12 +351,12 @@
     {
       "date": "2026-12-26",
       "status": "up",
-      "responseTime": 140,
-      "avgResponseTime": 209,
-      "upCount": 4,
+      "responseTime": 310,
+      "avgResponseTime": 229,
+      "upCount": 5,
       "degradedCount": 0,
       "downCount": 0,
-      "totalCount": 4,
+      "totalCount": 5,
       "incidents": 0,
       "uptime": 100
     }
@@ -1015,12 +1015,12 @@
     {
       "date": "2026-12-26",
       "status": "up",
-      "responseTime": 59,
-      "avgResponseTime": 75,
-      "upCount": 4,
+      "responseTime": 128,
+      "avgResponseTime": 86,
+      "upCount": 5,
       "degradedCount": 0,
       "downCount": 0,
-      "totalCount": 4,
+      "totalCount": 5,
       "incidents": 0,
       "uptime": 100
     }
