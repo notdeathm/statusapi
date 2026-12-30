@@ -1,6 +1,6 @@
 {
   "success": true,
-  "timestamp": "2026-12-30T03:04:23.298Z",
+  "timestamp": "2026-12-30T10:33:38.957Z",
   "services": [
     {
       "serviceId": "notdeath-website",
@@ -358,12 +358,12 @@
         {
           "date": "2026-12-30",
           "status": "up",
-          "responseTime": 259,
-          "avgResponseTime": 259,
-          "upCount": 1,
+          "responseTime": 283,
+          "avgResponseTime": 271,
+          "upCount": 2,
           "degradedCount": 0,
           "downCount": 0,
-          "totalCount": 1,
+          "totalCount": 2,
           "incidents": 0,
           "uptime": 100
         }
@@ -725,12 +725,12 @@
         {
           "date": "2026-12-30",
           "status": "up",
-          "responseTime": 56,
-          "avgResponseTime": 56,
-          "upCount": 1,
+          "responseTime": 139,
+          "avgResponseTime": 98,
+          "upCount": 2,
           "degradedCount": 0,
           "downCount": 0,
-          "totalCount": 1,
+          "totalCount": 2,
           "incidents": 0,
           "uptime": 100
         }
