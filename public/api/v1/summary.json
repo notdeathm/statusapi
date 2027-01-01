@@ -1,6 +1,6 @@
 {
   "success": true,
-  "timestamp": "2027-01-01T15:24:28.946Z",
+  "timestamp": "2027-01-01T21:45:13.612Z",
   "version": "4.0",
   "status": "operational",
   "summary": {
@@ -10,7 +10,7 @@
       "down": 0,
       "maintenance": 0
     },
-    "averageResponseTime": 239,
+    "averageResponseTime": 151,
     "servicesHealthy": 2,
     "totalServices": 2,
     "uptimePercentage": 100
